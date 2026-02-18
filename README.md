@@ -1,7 +1,7 @@
 
 # Cache Coherence Simulator
 
-A C++ simulator for cache coherence protocols (MESI, MOESI, Dragon) using PARSEC benchmark traces.  
+A python simulator for cache coherence protocols (MESI, MOESI, Dragon) using PARSEC benchmark traces.  
 It helps evaluate how different protocols perform in multicore systems by analyzing cache statistics and bus traffic.
 
 ## Features
